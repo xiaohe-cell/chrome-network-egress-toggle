@@ -1,6 +1,12 @@
-# Chrome 网络出口一键切换
+# Clash 开着，让 Chrome 一键切换代理和直连
 
-一个本地、开源的小工具：Clash Verge Rev / Mihomo 保持常开，在 Chrome 工具栏中一键选择“代理模式”或“直连模式”。
+想让 Chrome 临时直连，又想让其他软件沿用原来的代理规则？在 Windows 上配置好这个扩展后，点击 Chrome 工具栏里的 **直连模式** 就能切换，想切回来就点 **代理模式**。Clash Verge Rev 和 TUN 都可以一直开着。
+
+切换对**当前 Chrome 配置文件里的所有普通标签页**生效。首次使用需要在 Clash Verge Rev 中配置两个本机端口，再把扩展加载到 Chrome。
+
+**适用环境**　Windows 10/11、Google Chrome、Clash Verge Rev 2.x（Mihomo 1.19 或更高版本）。需自备可用的代理配置。
+
+[下载 v1.0.0 压缩包](https://github.com/xiaohe-cell/chrome-network-egress-toggle/releases/download/v1.0.0/chrome-network-egress-toggle-1.0.0.zip) · [查看 Clash 配置与扩展安装步骤](docs/DEPLOYMENT.md)
 
 ## 它解决什么问题
 
