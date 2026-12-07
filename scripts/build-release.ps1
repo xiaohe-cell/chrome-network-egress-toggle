@@ -21,7 +21,7 @@ foreach ($name in @("extension", "clash", "docs", "scripts")) {
     Copy-Item -LiteralPath (Join-Path $root $name) -Destination $stage -Recurse
 }
 
-foreach ($name in @("README.md", "SECURITY.md", "LICENSE")) {
+foreach ($name in @("README.md", "README.en.md", "SECURITY.md", "LICENSE")) {
     Copy-Item -LiteralPath (Join-Path $root $name) -Destination $stage
 }
 

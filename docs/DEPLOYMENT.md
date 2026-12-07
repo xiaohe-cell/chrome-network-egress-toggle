@@ -1,6 +1,10 @@
 # 部署说明
 
+[返回首页](../README.md) · [English setup](../README.en.md)
+
 ## 1. 部署前检查
+
+先解压 [v1.0.0 安装包](https://github.com/xiaohe-cell/chrome-network-egress-toggle/releases/tag/v1.0.0)，在包含 `scripts` 和 `extension` 的目录打开 PowerShell。先备份现有的订阅扩展脚本。
 
 在 PowerShell 中运行：
 
@@ -66,9 +70,11 @@ return config;
 
 ## 6. 验证切换
 
-- 点击“直连模式”，访问一个能显示出口 IP 的可信网站，记录 IP。
-- 点击“代理模式”，刷新同一网站，出口 IP 应发生变化。
-- 再分别测试一个只允许国内直连的网站和一个必须走代理的网站。
+1. 点“直连模式”，用新连接访问一个无需登录的网站。在 Mihomo 连接记录中核对入站 `chrome-direct` 和策略 `DIRECT`。
+2. 点“代理模式”，重新建立连接，核对入站 `chrome-proxy` 和实际选中的策略组。
+3. 工具栏的“直”或“代”表示所选模式。已有连接可能继续使用旧路由，策略组也可能选中直连，公网 IP 不一定改变。
+
+若切换后断网，先停用扩展，再检查 Mihomo 是否运行、脚本是否已加载、两个端口是否匹配。
 
 不要用需要登录、付款或提交表单的网站作为首次验证目标。
 
